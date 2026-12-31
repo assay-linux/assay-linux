@@ -1,0 +1,11 @@
+# archiso build artifacts
+/work/
+/out/
+*.iso
+*.img
+*.zst
+*.sha256
+
+# local environment / secrets
+.env
+.env.*
