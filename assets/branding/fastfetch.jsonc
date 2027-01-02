@@ -15,6 +15,10 @@
       "right": 3
     }
   },
+  "modules": [
+    "title", "separator", "os", "host", "kernel", "uptime", "packages",
+    "shell", "terminal", "cpu", "gpu", "memory", "swap", "disk", "locale"
+  ],
   "display": {
     "color": {
       "keys": "#22D3EE",

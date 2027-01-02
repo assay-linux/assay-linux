@@ -1,0 +1,10 @@
+# remove from airootfs
+[Trigger]
+Operation = Install
+Type = Package
+Target = filesystem
+
+[Action]
+Description = Set Assay Linux identity
+When = PostTransaction
+Exec = /usr/bin/install -m644 /usr/share/assay/os-release /usr/lib/os-release
